@@ -1,7 +1,9 @@
 Welcome to the hack-night wiki!
 
-## Creating a Pull Request (PR) for a submodule 
+## Creating a Pull Request (PR) for a GIT submodule 
  
+I like this method for "meta" repos like `hack-night` as it keeps the hack-night repo smaller over time, and I can still  commit/maintain my own project `git://github.com/shadowbq/shadowbq-loco-flag`.
+
 Fork the hack-night (https://github.com/rubyloco/hack-night.git) on github to your account (ala https://github.com/shadowbq/hack-night.git)
 
 Using the shell download your clone, create/switch to your topic branch, add your submodule, commit it, push it to your account.
